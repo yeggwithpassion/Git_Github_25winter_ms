@@ -380,3 +380,6 @@ merge和rebase都是两种合并的方法
 
 - <img src="./pic/image-20251128141429284.png" alt="image-20251128141429284"  />
 
+### （2）Github基本操作
+[给傻子的Git教程](https://www.bilibili.com/video/BV1Hkr7YYEh8/?share_source=copy_web&vd_source=5d6dffdc4713ba3f97c7918610dbb866)
+
